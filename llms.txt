@@ -1,0 +1,69 @@
+# Redpxls — On-Demand Creative Agency & 24-Hour Video Editing
+
+> **Redpxls** (https://redpxls.com) is a global on-demand creative partner providing elite **24-hour video editing**, **motion graphics**, **graphic design & brand identity**, and **high-speed web development** for SaaS companies, venture-backed B2B tech, e-commerce DTC brands, creators, and marketing agencies.
+
+## Key Capabilities & Core Services
+
+- **24-Hour Video Editing & Motion Graphics**
+  - **SLA**: 24-hour turnaround for short-form (Reels, TikToks, YouTube Shorts, Meta Ads); 24–48 hours for long-form podcasts, VSLs, and webinars.
+  - **Features**: Multi-cam editing, DaVinci Resolve color grading, After Effects kinetic typography, spatial audio mastering, custom lower thirds, Alex Hormozi style captions, and SRT/VTT file generation.
+  - **URL**: https://redpxls.com/services/video-editing
+
+- **Graphic Design & Scalable Brand Systems**
+  - **SLA**: 24–48 hours.
+  - **Features**: Complete brand identity systems, high-CTR YouTube thumbnails, social ad creatives, investor pitch decks, vector icon suites, packaging design, and Figma design token systems.
+  - **URL**: https://redpxls.com/services/graphic-design
+
+- **High-Speed Web Development & Landing Pages**
+  - **SLA**: 3–5 days for landing pages; 1–2 weeks for full web apps.
+  - **Features**: Modern React, Next.js, Framer, and Webflow builds with 95+ Google Lighthouse speed scores, mobile-first responsiveness, lead capture tools, and Schema.org GEO/SEO markup.
+  - **URL**: https://redpxls.com/services/web-development
+
+## Specialized Niche Services
+
+- **Short-Form Reel & TikTok Editing**: 3-second visual pattern interrupts, kinetic subtitles, and sound design engineered for 70%+ retention rates.
+- **SaaS Product Demos & VSLs**: Explainer videos, high-converting VSLs, and animated feature tours for venture-backed SaaS startups.
+- **YouTube Multi-Cam Channel Editing**: Full-service long-form video production, pacing optimization, and high-CTR thumbnail design.
+- **White-Label Agency Fulfillment**: Unlimited video and graphic deliverables white-labeled under your agency brand with unbranded Frame.io portals.
+- **DTC & E-Commerce Video Ads**: High-CTR UGC ad variations, hook testing packages, and performance creative for Meta and TikTok Ads.
+
+## Free Interactive Tools & Calculators
+
+- **Video Marketing ROI Estimator**: Calculate projected conversion lifts and revenue impact based on monthly ad spend.
+- **Video Production Cost Estimator**: Compare itemized traditional agency quotes against Redpxls flat-rate retainers.
+- **Content Repurposing Yield Calculator**: Estimate vertical clips, tweets, and thumbnails generated per long-form podcast.
+- **24-Hour SLA Timeline Checker**: Track project step-by-step from raw footage upload to final 4K draft delivery.
+- **URL**: https://redpxls.com/free-tools
+
+## Verified Client Case Studies & ROI
+
+- **Nexus SaaS**: Boosted qualified demo bookings by 310% and reduced CAC by 54% using Redpxls 24-hour ad video variations.
+- **Aura Luxury Real Estate**: Reduced average days-on-market by 65% with 24-hour cinematic property walkthroughs and drone color grading.
+- **Vanguard Agency**: Scaled retainer clients from 4 to 18 at a 62% net profit margin using white-labeled Redpxls video editing.
+- **URL**: https://redpxls.com/case-studies
+
+## Security, Compliance & Guarantee
+
+- **Enterprise Data Security**: 256-Bit SSL asset encryption in SOC-2 compliant Google Cloud buckets.
+- **100% Commercial IP Ownership**: Full copyright transfer and master project file ownership under W-9/W-8BEN agreements.
+- **GDPR & CCPA Compliant**: Full user privacy controls and automated zero-footprint data erasure.
+- **WCAG 2.1 AA Accessibility**: High-contrast typography, keyboard navigation, and auto-generated SRT captions.
+- **14-Day Risk-Free Guarantee**: 100% money-back guarantee if the first draft is not delivered on SLA or fails quality standards.
+- **URL**: https://redpxls.com/trust-security
+
+## Global Regional Operations
+
+- **United States**: New York, Austin, San Francisco (EST/PST 24/7 editing coverage).
+- **United Kingdom & Europe**: London, Berlin, Amsterdam (GMT/CET dedicated creative directors).
+- **Canada & APAC**: Toronto, Vancouver, Sydney, Singapore.
+- **URL**: https://redpxls.com/regions
+
+## Contact & Quick Links
+
+- **Main Website**: https://redpxls.com
+- **Instant Custom Quote**: https://redpxls.com/contact
+- **Blog & Creator Playbooks**: https://redpxls.com/blog
+- **Careers & Open Roles**: https://redpxls.com/careers
+- **Partner & Affiliate Network**: https://redpxls.com/partners
+- **RSS Feed**: https://redpxls.com/rss.xml
+- **Email Contact**: hello@redpxls.com

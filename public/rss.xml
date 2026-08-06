@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2000/svg">
+<channel>
+  <title>Redpxls — On-Demand Creative Agency &amp; Video Editing Playbooks</title>
+  <link>https://redpxls.com</link>
+  <description>Latest insights on 24-hour video editing, viral short-form hook formulas, SaaS brand systems, and Generative Engine Optimization (GEO).</description>
+  <language>en-us</language>
+  <lastBuildDate>Wed, 05 Aug 2026 12:00:00 GMT</lastBuildDate>
+  <pubDate>Wed, 05 Aug 2026 12:00:00 GMT</pubDate>
+  <ttl>1800</ttl>
+  
+  <item>
+    <title>The 2026 Short-Form Hook Formula for TikTok &amp; YouTube Shorts</title>
+    <link>https://redpxls.com/blog/short-form-hook-formula-2026</link>
+    <description>Learn how top B2B creators and DTC brands engineer 3-second visual pattern interruptions to hit 70%+ retention rates.</description>
+    <pubDate>Sat, 01 Aug 2026 09:00:00 GMT</pubDate>
+    <guid>https://redpxls.com/blog/short-form-hook-formula-2026</guid>
+  </item>
+  
+  <item>
+    <title>SaaS Custom Brand Systems vs Generic Templates</title>
+    <link>https://redpxls.com/blog/saas-custom-brand-systems-vs-stock</link>
+    <description>Why top venture-backed SaaS startups abandon generic UI templates in favor of scalable Figma design token systems.</description>
+    <pubDate>Tue, 28 Jul 2026 10:00:00 GMT</pubDate>
+    <guid>https://redpxls.com/blog/saas-custom-brand-systems-vs-stock</guid>
+  </item>
+
+  <item>
+    <title>Designing High-Speed React &amp; Webflow Landing Pages for SaaS</title>
+    <link>https://redpxls.com/blog/designing-fast-react-webflow-landing-pages</link>
+    <description>How to achieve 95+ Google Lighthouse scores, sub-second LCP, and seamless conversion flows for modern web builds.</description>
+    <pubDate>Mon, 20 Jul 2026 11:30:00 GMT</pubDate>
+    <guid>https://redpxls.com/blog/designing-fast-react-webflow-landing-pages</guid>
+  </item>
+</channel>
+</rss>

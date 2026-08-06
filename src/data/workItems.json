@@ -1,50 +1,65 @@
 [
   {
-    "title": "Fonio AI Premium Saas Animation",
-    "description": "Enterprise Premium Saas Animation",
+    "id": "fonio-ai-premium-saas-animation",
+    "title": "Fonio AI Premium SaaS Animation",
+    "description": "Enterprise premium SaaS animation crafted to communicate a complex AI product through clean visuals, motion, and storytelling.",
+    "category": "Motion",
     "videoUrl": "https://www.youtube.com/embed/kGB1xLBWFO4?si=Bk15elbu3YFJSiFl"
-  }
-  ,
+  },
   {
+    "id": "minimalist-reel-edit",
     "title": "Minimalist Reel Edit",
-    "description": "A high-retention reel edit with captions, cuts, motion graphics, and sound design.",
+    "description": "A high-retention short-form edit featuring captions, sharp cuts, motion graphics, and sound design.",
+    "category": "Video",
     "videoUrl": "https://youtube.com/shorts/9wAJ6AIP-3w?si=Uek5l9Pc-PaQxHZO"
   },
   {
-    "title": "Minimalist Reel Edit Digital hunch",
-    "description": "A high-retention reel edit with captions, cuts, motion graphics, and sound design.",
+    "id": "minimalist-reel-edit-digital-hunch",
+    "title": "Minimalist Reel Edit — Digital Hunch",
+    "description": "A clean social-first video edit designed for attention, retention, and modern brand communication.",
+    "category": "Video",
     "videoUrl": "https://youtube.com/shorts/nuCpr7hqp1g"
   },
   {
+    "id": "podcast-edit",
     "title": "Podcast Edit",
-    "description": "A high-retention podcast edit with captions, cuts, motion graphics, and sound design.",
+    "description": "A polished podcast edit combining pacing, captions, visual transitions, motion graphics, and sound design.",
+    "category": "Video",
     "videoUrl": "https://www.youtube.com/watch?v=aNSCzgsxwrY"
   },
   {
-    "title": "Illustration animation video",
-    "description": "I Appsys illustration animation video.",
+    "id": "appsys-illustration-animation",
+    "title": "Appsys Illustration Animation",
+    "description": "An illustration-led animation created to simplify product communication through engaging visual storytelling.",
+    "category": "Motion",
     "videoUrl": "https://www.youtube.com/embed/mW0ypbyR6zI?si=7nKJoSeTW7kda7IY"
   },
   {
-    "title": "2d illustrate video",
-    "description": "Kaddy 2d Illustration Animation",
+    "id": "kaddy-2d-illustration-video",
+    "title": "Kaddy 2D Illustration Video",
+    "description": "A 2D illustration animation combining storytelling, visual design, and motion to explain the product clearly.",
+    "category": "Motion",
     "videoUrl": "https://www.youtube.com/embed/_Esfb5ckPmY?si=79KXYThu0DEW033h"
   },
   {
-    "title": "Ui saas animation ",
-    "description": "clear book Ui saas animation ",
+    "id": "clearbook-ui-saas-animation",
+    "title": "ClearBook UI SaaS Animation",
+    "description": "A UI-focused SaaS animation showcasing product workflows, interface interactions, and key product moments.",
+    "category": "Motion",
     "videoUrl": "https://www.youtube.com/embed/0bZGd9stugw?si=wyjTcP4lcHgIUcS_"
   },
   {
-    "title": "Ui Enterprise animation",
-    "description": "enterprise premium dashboard ui saas animation",
+    "id": "enterprise-dashboard-ui-animation",
+    "title": "Enterprise Dashboard UI Animation",
+    "description": "A premium product animation focused on enterprise dashboard interfaces and modern SaaS product presentation.",
+    "category": "Motion",
     "videoUrl": "https://www.youtube.com/embed/V4y2qmY7b9k?si=7fCb69hywqdhXVor"
   },
   {
-    "title": "Premium Saas Animation",
-    "description": "Enterprise Premium Saas Animation",
+    "id": "premium-saas-animation",
+    "title": "Premium SaaS Animation",
+    "description": "An enterprise-focused SaaS animation designed to present product capabilities through premium motion design.",
+    "category": "Motion",
     "videoUrl": "https://www.youtube.com/embed/3Z1Al-pnPJ4?si=MasRe9A7m9xFY6gP"
   }
- 
-
 ]
