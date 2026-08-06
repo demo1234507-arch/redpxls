@@ -16,6 +16,7 @@ import {
   ArrowRight,
   HelpCircle
 } from 'lucide-react';
+import submitLead from '../lib/submitLead';
 
 interface ContactPageProps {
   onStartProject: () => void;
@@ -59,8 +60,39 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onStartProject, onNavS
     setTimeout(() => setCopiedEmail(false), 2000);
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    await submitLead({
+
+leadType:"contact",
+
+source:"Website",
+
+fullName,
+
+email,
+
+phone:"",
+
+company,
+
+services:selectedServices.join(", "),
+
+budget,
+
+contactPreference:"",
+
+requirements:message,
+
+turnaround:"",
+
+pageUrl:window.location.href,
+
+userAgent:navigator.userAgent,
+
+ipAddress:""
+
+});
     setFormSubmitted(true);
   };
 

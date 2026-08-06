@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { X, Check, ArrowRight, Zap, Clock, ShieldCheck, Sparkles, Video, Palette, Globe, TrendingUp, HelpCircle, FileText, Send, User, Mail, Phone, MessageSquare, Compass, CheckCircle2, ChevronRight, Sliders } from 'lucide-react';
-
+import submitLead from '../lib/submitLead';
 interface QuoteModalProps {
   isOpen: boolean;
   initialEmail?: string;
@@ -66,13 +66,75 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({ isOpen, initialEmail = '
     }
   };
 
-  const handleSubmitQuote = (e: React.FormEvent) => {
+  const handleSubmitQuote = async (e: React.FormEvent) => {
     e.preventDefault();
+    await submitLead({
+
+leadType:"quote",
+
+source:"Website",
+
+fullName:quoteName,
+
+email:email,
+
+phone:quotePhone,
+
+company:"",
+
+services:selectedServices.join(", "),
+
+budget:quoteBudget,
+
+contactPreference:"",
+
+requirements:customRequirements,
+
+turnaround:quoteSpeed,
+
+pageUrl:window.location.href,
+
+userAgent:navigator.userAgent,
+
+ipAddress:""
+
+});
     setQuoteSubmitted(true);
   };
 
-  const handleSubmitLeadForm = (e: React.FormEvent) => {
+  const handleSubmitLeadForm =  async (e: React.FormEvent) => {
     e.preventDefault();
+    await submitLead({
+
+leadType:"discovery",
+
+source:"Website",
+
+fullName:leadName,
+
+email:leadEmail,
+
+phone:leadPhone,
+
+company:leadCompany,
+
+services:"",
+
+budget:leadBudget,
+
+contactPreference:leadContactPref,
+
+requirements:leadDetails,
+
+turnaround:"",
+
+pageUrl:window.location.href,
+
+userAgent:navigator.userAgent,
+
+ipAddress:""
+
+});
     setLeadSubmitted(true);
   };
 
