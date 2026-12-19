@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useMemo, useState, useEffect, useRef } from 'react';
 
 export const PixelTilesBackground: React.FC = () => {
@@ -61,7 +63,13 @@ export const PixelTilesBackground: React.FC = () => {
   };
 
   const tiles = useMemo(() => {
-    const tileList = [];
+    const tileList: {
+      id: string;
+      row: number;
+      col: number;
+      isRedArea: boolean;
+      isWaveEdge: boolean;
+    }[] = [];
     for (let r = 0; r < rows; r++) {
       for (let c = 0; c < cols; c++) {
         const waveRow = getWaveStartRow(c);

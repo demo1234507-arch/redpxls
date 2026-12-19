@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useState } from 'react';
 import { ChevronDown, Search, Sparkles, HelpCircle, MessageSquare } from 'lucide-react';
 import { FAQ_ITEMS, FaqItem } from '../data/seoData';

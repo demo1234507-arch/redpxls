@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useState } from 'react';
 import { X, ArrowRight, CheckCircle2 } from 'lucide-react';
 

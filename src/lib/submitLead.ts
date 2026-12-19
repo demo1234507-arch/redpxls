@@ -1,10 +1,10 @@
 export default async function submitLead(data: Record<string, string>) {
-//   alert("submitLead called");
+  const scriptUrl = process.env.NEXT_PUBLIC_GOOGLE_SCRIPT_URL;
+  if (!scriptUrl) {
+    throw new Error("Missing NEXT_PUBLIC_GOOGLE_SCRIPT_URL environment variable");
+  }
 
-  console.log("submitLead called");
-  console.log(import.meta.env.VITE_GOOGLE_SCRIPT_URL);
-
-  const response = await fetch(import.meta.env.VITE_GOOGLE_SCRIPT_URL, {
+  const response = await fetch(scriptUrl, {
     method: "POST",
     headers: {
       "Content-Type": "application/x-www-form-urlencoded",
@@ -12,5 +12,5 @@ export default async function submitLead(data: Record<string, string>) {
     body: new URLSearchParams(data),
   });
 
-  console.log(response.status);
+  return response.status;
 }
