@@ -1,0 +1,3 @@
+module.exports=[34457,a=>{"use strict";var b=a.i(7997),c=a.i(94073);a.s(["default",0,function(){return(0,b.jsx)(c.TermsPageClient,{})},"metadata",0,{title:"Terms of Service",description:"Terms of Service and client agreement details for Redpxls creative services.",alternates:{canonical:"https://redpxls.com/terms"}}])},93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},18315,function(a){a.n(a.i(34457))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__1vcr7mnk2w3b1._.js.map

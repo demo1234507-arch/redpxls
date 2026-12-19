@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/compare-alternatives/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { CompareAlternativesPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Why Redpxls vs In-House Hiring & Freelancers\",\n  description:\n    \"Compare Redpxls on-demand creative teams against hiring in-house editors, freelancers, and traditional agencies. Save $80k+/year with 24-hour turnaround.\",\n  alternates: {\n    canonical: \"https://redpxls.com/compare-alternatives\",\n  },\n  openGraph: {\n    title: \"Why Redpxls vs In-House Hiring & Freelancers | Redpxls\",\n    description:\n      \"Compare Redpxls on-demand creative teams against hiring in-house editors, freelancers, and traditional agencies.\",\n    url: \"https://redpxls.com/compare-alternatives\",\n  },\n};\n\nexport default function CompareAlternativesRoute() {\n  return <CompareAlternativesPageClient />;\n}\n"],"names":["metadata","title","description","alternates","canonical","openGraph","url","CompareAlternativesRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAiBe,SAASO,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,6BAA6B,CAAA,CAAA,EACvC,eAjBkC,CAChCN,MAAO,+CACPC,YACE,4JACFC,WAAY,CACVC,UAAW,0CACb,EACAC,UAAW,CACTJ,MAAO,yDACPC,YACE,mHACFI,IAAK,0CACP,CACF"}},
+    {"offset": {"line": 0, "column": 702}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 709}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 853}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 860}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 888}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

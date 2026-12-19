@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 38}, "map": {"version":3,"sources":["../../../../src/app/not-found.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { NotFoundPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Page Not Found\",\n  description:\n    \"The page you are looking for might have been moved, renamed, or is temporarily unavailable.\",\n  robots: {\n    index: false,\n    follow: true,\n  },\n};\n\nexport default function NotFound() {\n  return <NotFoundPageClient />;\n}\n"],"names":["metadata","title","description","robots","index","follow","NotFound"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAYe,SAASM,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,kBAAkB,CAAA,CAAA,EAC5B,eAZkC,CAChCL,MAAO,iBACPC,YACE,8FACFC,OAAQ,CACNC,MAAO,GACPC,QAAQ,CACV,CACF"}},
+    {"offset": {"line": 0, "column": 311}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 318}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 345}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

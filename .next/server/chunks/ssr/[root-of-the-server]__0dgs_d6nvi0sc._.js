@@ -1,0 +1,3 @@
+module.exports=[41587,a=>{"use strict";var b=a.i(7997),c=a.i(94073);a.s(["default",0,function(){return(0,b.jsx)(c.ServicePageClient,{serviceSlug:"short-form-viral-reels"})},"metadata",0,{title:"On-Demand Creative & Video Editing Services",description:"24-hour video editing, short-form viral reels, YouTube documentaries, DTC video ads, graphic design, and web development.",alternates:{canonical:"https://redpxls.com/services"}}])},93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},33772,function(a){a.n(a.i(41587))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__0dgs_d6nvi0sc._.js.map

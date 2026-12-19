@@ -1,0 +1,3 @@
+module.exports=[43348,a=>{"use strict";var b=a.i(7997),c=a.i(94073);a.s(["default",0,function(){return(0,b.jsx)(c.CareersPartnersPageClient,{initialTab:"partners"})},"metadata",0,{title:"Partner & Affiliate Program",description:"Earn recurring revenue by referring SaaS companies, creators, and DTC brands to Redpxls on-demand creative services.",alternates:{canonical:"https://redpxls.com/partners"}}])},93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},42181,function(a){a.n(a.i(43348))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__1qtbs9ddaabs0._.js.map

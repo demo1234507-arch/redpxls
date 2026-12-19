@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/trust-security/layout,_N_T_/trust-security/page,_N_T_/trust-security"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_index",
+    "/trust-security/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/936728eab5884203f146ee4b64a74d5d2f2bd0494cbade19feb2078303f0ac76/$/trust-security",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/trust-security/page"
+    },
+    "isFallback": false
+  }
+}

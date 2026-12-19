@@ -1,0 +1,30 @@
+{
+  "version": 4,
+  "routes": {
+    "/services/short-form-viral-reels": {},
+    "/services/youtube-longform-documentaries": {},
+    "/services/dtc-ecommerce-video-ads": {},
+    "/services/saas-b2b-product-demos": {},
+    "/services/podcast-multicam-editing": {},
+    "/services/course-masterclass-editing": {},
+    "/services/corporate-keynotes-event-recap": {},
+    "/services/3d-motion-graphics-vfx": {},
+    "/services/high-ctr-youtube-thumbnails": {},
+    "/services/ai-avatar-dubbing-localization": {},
+    "/services/video-editing": {},
+    "/services/graphic-design": {},
+    "/services/web-development": {}
+  },
+  "dynamicRoutes": {
+    "/services/[slug]": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": null,
+      "fallbackRevalidate": false,
+      "fallbackSourceRoute": "/services/[slug]",
+      "routeRegex": "^\\/services\\/([^/]+?)(?:\\/)?$",
+      "allowHeader": []
+    }
+  },
+  "notFoundRoutes": []
+}

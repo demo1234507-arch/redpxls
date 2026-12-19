@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/terms/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { TermsPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Terms of Service\",\n  description:\n    \"Terms of Service and client agreement details for Redpxls creative services.\",\n  alternates: {\n    canonical: \"https://redpxls.com/terms\",\n  },\n};\n\nexport default function TermsRoute() {\n  return <TermsPageClient />;\n}\n"],"names":["metadata","title","description","alternates","canonical","TermsRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAWe,SAASK,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,eAAe,CAAA,CAAA,EACzB,eAXkC,CAChCJ,MAAO,mBACPC,YACE,+EACFC,WAAY,CACVC,UAAW,2BACb,CACF"}},
+    {"offset": {"line": 0, "column": 319}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 326}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 470}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 477}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 505}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

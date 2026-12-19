@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/resources/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { ResourcesPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Free Playbooks, Calculators & Growth Resources\",\n  description:\n    \"Calculate your video editing ROI, estimate custom project costs, and access the 2026 Generative Engine Optimization (GEO) Playbook.\",\n  keywords: [\n    \"GEO playbook\",\n    \"video marketing ROI calculator\",\n    \"viral video hook templates\",\n    \"saas video editing case study\",\n    \"redpxls resources\",\n  ],\n  alternates: {\n    canonical: \"https://redpxls.com/resources\",\n  },\n  openGraph: {\n    title: \"Free Playbooks, Calculators & Growth Resources | Redpxls\",\n    description:\n      \"Calculate your video editing ROI, estimate custom project costs, and access the 2026 Generative Engine Optimization (GEO) Playbook.\",\n    url: \"https://redpxls.com/resources\",\n  },\n};\n\nexport default function ResourcesRoute() {\n  return <ResourcesPageClient />;\n}\n"],"names":["metadata","title","description","keywords","alternates","canonical","openGraph","url","ResourcesRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAwBe,SAASQ,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,mBAAmB,CAAA,CAAA,EAC7B,eAxBkC,CAChCP,MAAO,iDACPC,YACE,sIACFC,SAAU,CACR,eACA,iCACA,6BACA,gCACA,oBACD,CACDC,WAAY,CACVC,UAAW,+BACb,EACAC,UAAW,CACTL,MAAO,2DACPC,YACE,sIACFK,IAAK,+BACP,CACF"}},
+    {"offset": {"line": 0, "column": 811}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 818}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 962}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 969}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 997}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

@@ -1,0 +1,3 @@
+module.exports=[38414,a=>{"use strict";var b=a.i(7997),c=a.i(94073);a.s(["default",0,function(){return(0,b.jsx)(c.FaqPageClient,{})},"metadata",0,{title:"Frequently Asked Questions & SLA Guarantees",description:"Answers to common questions about Redpxls 24-hour video editing turnaround, unlimited revisions, IP ownership, and GEO optimization.",alternates:{canonical:"https://redpxls.com/faq"}}])},93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},63350,function(a){a.n(a.i(38414))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__20bkiznr578o8._.js.map

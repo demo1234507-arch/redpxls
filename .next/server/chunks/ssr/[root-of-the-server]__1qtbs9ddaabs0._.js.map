@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/partners/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { CareersPartnersPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Partner & Affiliate Program\",\n  description:\n    \"Earn recurring revenue by referring SaaS companies, creators, and DTC brands to Redpxls on-demand creative services.\",\n  alternates: {\n    canonical: \"https://redpxls.com/partners\",\n  },\n};\n\nexport default function PartnersRoute() {\n  return <CareersPartnersPageClient initialTab=\"partners\" />;\n}\n"],"names":["metadata","title","description","alternates","canonical","PartnersRoute","initialTab"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAWe,SAASK,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,yBAAyB,CAAA,CAACC,WAAW,YAC/C,eAXkC,CAChCL,MAAO,8BACPC,YACE,uHACFC,WAAY,CACVC,UAAW,8BACb,CACF"}},
+    {"offset": {"line": 0, "column": 404}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 411}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 555}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 562}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 590}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

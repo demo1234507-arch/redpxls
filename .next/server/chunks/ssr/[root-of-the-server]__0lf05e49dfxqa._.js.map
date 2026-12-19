@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/global-regions/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { GlobalRegionsPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"US, UK, Canada & EU Coverage | Global Creative Hub\",\n  description:\n    \"24-hour creative production across EST, PST, GMT, and CET timezones. Dedicated creative directors and vetted top 1% editors serving North America and Europe.\",\n  alternates: {\n    canonical: \"https://redpxls.com/global-regions\",\n  },\n  openGraph: {\n    title: \"US, UK, Canada & EU Coverage | Global Creative Hub | Redpxls\",\n    description:\n      \"24-hour creative production across EST, PST, GMT, and CET timezones.\",\n    url: \"https://redpxls.com/global-regions\",\n  },\n};\n\nexport default function GlobalRegionsRoute() {\n  return <GlobalRegionsPageClient />;\n}\n"],"names":["metadata","title","description","alternates","canonical","openGraph","url","GlobalRegionsRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAiBe,SAASO,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,uBAAuB,CAAA,CAAA,EACjC,eAjBkC,CAChCN,MAAO,qDACPC,YACE,gKACFC,WAAY,CACVC,UAAW,oCACb,EACAC,UAAW,CACTJ,MAAO,+DACPC,YACE,uEACFI,IAAK,oCACP,CACF"}},
+    {"offset": {"line": 0, "column": 656}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 663}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 807}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 814}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 842}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

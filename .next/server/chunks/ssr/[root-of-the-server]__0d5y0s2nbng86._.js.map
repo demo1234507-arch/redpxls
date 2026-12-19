@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 38}, "map": {"version":3,"sources":["../../../../src/app/careers/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { CareersPartnersPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Careers & Open Roles | Join the Top 1% Creative Network\",\n  description:\n    \"Apply to join Redpxls as a vetted video editor, motion graphics designer, creative director, or full-stack web developer.\",\n  alternates: {\n    canonical: \"https://redpxls.com/careers\",\n  },\n};\n\nexport default function CareersRoute() {\n  return <CareersPartnersPageClient initialTab=\"careers\" />;\n}\n"],"names":["metadata","title","description","alternates","canonical","CareersRoute","initialTab"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAWe,SAASK,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,yBAAyB,CAAA,CAACC,WAAW,WAC/C,eAXkC,CAChCL,MAAO,0DACPC,YACE,4HACFC,WAAY,CACVC,UAAW,6BACb,CACF"}},
+    {"offset": {"line": 0, "column": 434}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 441}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 585}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 592}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 619}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

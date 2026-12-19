@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/white-label/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { AgencyWhiteLabelPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"White-Label Agency Partner Program\",\n  description:\n    \"Scale your agency margins with Redpxls white-label video editing, graphic design, and web development. 65%+ net margins, NDA protection, and 24-hour SLAs.\",\n  alternates: {\n    canonical: \"https://redpxls.com/white-label\",\n  },\n  openGraph: {\n    title: \"White-Label Agency Partner Program | Redpxls\",\n    description:\n      \"Scale your agency margins with Redpxls white-label video editing, graphic design, and web development.\",\n    url: \"https://redpxls.com/white-label\",\n  },\n};\n\nexport default function WhiteLabelRoute() {\n  return <AgencyWhiteLabelPageClient />;\n}\n"],"names":["metadata","title","description","alternates","canonical","openGraph","url","WhiteLabelRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAiBe,SAASO,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,0BAA0B,CAAA,CAAA,EACpC,eAjBkC,CAChCN,MAAO,qCACPC,YACE,6JACFC,WAAY,CACVC,UAAW,iCACb,EACAC,UAAW,CACTJ,MAAO,+CACPC,YACE,yGACFI,IAAK,iCACP,CACF"}},
+    {"offset": {"line": 0, "column": 652}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 659}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 803}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 810}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 838}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

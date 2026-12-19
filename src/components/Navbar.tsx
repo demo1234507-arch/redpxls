@@ -1,5 +1,7 @@
+"use client";
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import { NavDropdowns } from './NavDropdowns';
 
@@ -37,18 +39,15 @@ export const Navbar: React.FC<NavbarProps> = ({
       <div className="max-w-[1240px] mx-auto bg-white/95 backdrop-blur-md rounded-full border border-slate-200/80 shadow-[0_8px_30px_rgb(0,0,0,0.04)] px-5 sm:px-7 py-3 flex items-center justify-between">
 
         {/* BRAND */}
-        <a
+        <Link
           href="/"
-          onClick={(e) => {
-            e.preventDefault();
-            onNavSelect('home');
-          }}
+          onClick={() => setActiveMenu(null)}
           className="flex items-center group cursor-pointer select-none"
         >
           <span className="font-heading font-black text-xl sm:text-2xl tracking-tight text-slate-950 font-extrabold hover:text-red-600 transition-colors">
             Red<span className="text-red-600">pxls</span>
           </span>
-        </a>
+        </Link>
 
         {/* DESKTOP NAVIGATION */}
         <nav className="hidden md:flex items-center gap-1 lg:gap-2">
@@ -135,13 +134,16 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
 
           {/* CONTACT */}
-          <a
+          <Link
             href="/contact"
-            onClick={handleContact}
+            onClick={() => {
+              setActiveMenu(null);
+              setMobileMenuOpen(false);
+            }}
             className="px-3.5 py-2 text-sm font-semibold text-slate-700 hover:text-slate-950 transition-colors rounded-full hover:bg-slate-50"
           >
             Contact
-          </a>
+          </Link>
         </nav>
 
         {/* DESKTOP CTA */}
@@ -241,13 +243,16 @@ export const Navbar: React.FC<NavbarProps> = ({
               Pricing & FAQ
             </button>
 
-            <a
+            <Link
               href="/contact"
-              onClick={handleContact}
+              onClick={() => {
+                setActiveMenu(null);
+                setMobileMenuOpen(false);
+              }}
               className="p-3 text-left hover:bg-slate-50 rounded-xl"
             >
               Contact
-            </a>
+            </Link>
           </div>
 
           <div className="pt-2 border-t border-slate-100 flex flex-col gap-2">
