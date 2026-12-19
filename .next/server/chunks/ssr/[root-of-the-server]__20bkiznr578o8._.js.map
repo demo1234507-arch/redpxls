@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/faq/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { FaqPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Frequently Asked Questions & SLA Guarantees\",\n  description:\n    \"Answers to common questions about Redpxls 24-hour video editing turnaround, unlimited revisions, IP ownership, and GEO optimization.\",\n  alternates: {\n    canonical: \"https://redpxls.com/faq\",\n  },\n};\n\nexport default function FaqRoute() {\n  return <FaqPageClient />;\n}\n"],"names":["metadata","title","description","alternates","canonical","FaqRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAWe,SAASK,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,aAAa,CAAA,CAAA,EACvB,eAXkC,CAChCJ,MAAO,8CACPC,YACE,uIACFC,WAAY,CACVC,UAAW,yBACb,CACF"}},
+    {"offset": {"line": 0, "column": 398}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 405}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 549}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 556}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 584}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

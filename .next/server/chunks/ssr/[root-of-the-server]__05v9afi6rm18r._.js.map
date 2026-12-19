@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/trust-security/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { TrustSecurityPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Trust, Security, GDPR & Compliance\",\n  description:\n    \"Enterprise-grade NDA protection, GDPR compliance, WCAG accessibility standards, and full IP ownership guarantees at Redpxls.\",\n  alternates: {\n    canonical: \"https://redpxls.com/trust-security\",\n  },\n};\n\nexport default function TrustSecurityRoute() {\n  return <TrustSecurityPageClient />;\n}\n"],"names":["metadata","title","description","alternates","canonical","TrustSecurityRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAWe,SAASK,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,uBAAuB,CAAA,CAAA,EACjC,eAXkC,CAChCJ,MAAO,qCACPC,YACE,+HACFC,WAAY,CACVC,UAAW,oCACb,CACF"}},
+    {"offset": {"line": 0, "column": 402}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 409}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 553}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 560}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 588}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

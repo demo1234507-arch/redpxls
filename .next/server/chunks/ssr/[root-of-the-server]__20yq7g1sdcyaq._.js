@@ -1,0 +1,3 @@
+module.exports=[51676,a=>{"use strict";var b=a.i(7997),c=a.i(94073);a.s(["default",0,function(){return(0,b.jsx)(c.IndustryPageClient,{industryName:"SaaS & Tech Startups"})},"metadata",0,{title:"Industries We Serve | SaaS, E-Commerce, Creators & Agencies",description:"Tailored 24-hour video editing, motion graphics, and web app development engineered for SaaS, DTC e-commerce, creators, FinTech, and agencies.",alternates:{canonical:"https://redpxls.com/industries"}}])},93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},18023,function(a){a.n(a.i(51676))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__20yq7g1sdcyaq._.js.map

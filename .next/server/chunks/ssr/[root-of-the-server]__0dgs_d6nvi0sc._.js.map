@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/services/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { ServicePageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"On-Demand Creative & Video Editing Services\",\n  description:\n    \"24-hour video editing, short-form viral reels, YouTube documentaries, DTC video ads, graphic design, and web development.\",\n  alternates: {\n    canonical: \"https://redpxls.com/services\",\n  },\n};\n\nexport default function ServicesIndexRoute() {\n  return <ServicePageClient serviceSlug=\"short-form-viral-reels\" />;\n}\n"],"names":["metadata","title","description","alternates","canonical","ServicesIndexRoute","serviceSlug"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAWe,SAASK,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,iBAAiB,CAAA,CAACC,YAAY,0BACxC,eAXkC,CAChCL,MAAO,8CACPC,YACE,4HACFC,WAAY,CACVC,UAAW,8BACb,CACF"}},
+    {"offset": {"line": 0, "column": 432}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 439}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 583}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 590}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 618}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

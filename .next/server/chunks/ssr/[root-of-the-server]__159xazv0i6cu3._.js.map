@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/case-studies/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { CaseStudiesPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Verified Client Case Studies & ROI\",\n  description:\n    \"Explore verified client results, ROAS lifts, organic subscriber growth, and conversion case studies delivered by Redpxls.\",\n  alternates: {\n    canonical: \"https://redpxls.com/case-studies\",\n  },\n  openGraph: {\n    title: \"Verified Client Case Studies & ROI | Redpxls\",\n    description:\n      \"Explore verified client results, ROAS lifts, organic subscriber growth, and conversion case studies delivered by Redpxls.\",\n    url: \"https://redpxls.com/case-studies\",\n  },\n};\n\nexport default function CaseStudiesRoute() {\n  return <CaseStudiesPageClient />;\n}\n"],"names":["metadata","title","description","alternates","canonical","openGraph","url","CaseStudiesRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAiBe,SAASO,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,qBAAqB,CAAA,CAAA,EAC/B,eAjBkC,CAChCN,MAAO,qCACPC,YACE,4HACFC,WAAY,CACVC,UAAW,kCACb,EACAC,UAAW,CACTJ,MAAO,+CACPC,YACE,4HACFI,IAAK,kCACP,CACF"}},
+    {"offset": {"line": 0, "column": 635}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 642}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 786}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 793}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 821}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

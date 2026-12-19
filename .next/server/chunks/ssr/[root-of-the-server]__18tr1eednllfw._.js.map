@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/privacy/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { PrivacyPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Privacy Policy\",\n  description:\n    \"Privacy policy and data protection commitments by Redpxls Creative Studio.\",\n  alternates: {\n    canonical: \"https://redpxls.com/privacy\",\n  },\n};\n\nexport default function PrivacyRoute() {\n  return <PrivacyPageClient />;\n}\n"],"names":["metadata","title","description","alternates","canonical","PrivacyRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAWe,SAASK,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,iBAAiB,CAAA,CAAA,EAC3B,eAXkC,CAChCJ,MAAO,iBACPC,YACE,6EACFC,WAAY,CACVC,UAAW,6BACb,CACF"}},
+    {"offset": {"line": 0, "column": 319}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 326}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 470}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 477}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 505}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

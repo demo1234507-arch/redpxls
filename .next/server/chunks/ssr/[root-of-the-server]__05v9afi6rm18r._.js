@@ -1,0 +1,3 @@
+module.exports=[76155,a=>{"use strict";var b=a.i(7997),c=a.i(94073);a.s(["default",0,function(){return(0,b.jsx)(c.TrustSecurityPageClient,{})},"metadata",0,{title:"Trust, Security, GDPR & Compliance",description:"Enterprise-grade NDA protection, GDPR compliance, WCAG accessibility standards, and full IP ownership guarantees at Redpxls.",alternates:{canonical:"https://redpxls.com/trust-security"}}])},93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},82632,function(a){a.n(a.i(76155))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__05v9afi6rm18r._.js.map

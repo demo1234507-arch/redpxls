@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/industries/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { IndustryPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Industries We Serve | SaaS, E-Commerce, Creators & Agencies\",\n  description:\n    \"Tailored 24-hour video editing, motion graphics, and web app development engineered for SaaS, DTC e-commerce, creators, FinTech, and agencies.\",\n  alternates: {\n    canonical: \"https://redpxls.com/industries\",\n  },\n};\n\nexport default function IndustriesIndexRoute() {\n  return <IndustryPageClient industryName=\"SaaS & Tech Startups\" />;\n}\n"],"names":["metadata","title","description","alternates","canonical","IndustriesIndexRoute","industryName"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAWe,SAASK,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,kBAAkB,CAAA,CAACC,aAAa,wBAC1C,eAXkC,CAChCL,MAAO,8DACPC,YACE,iJACFC,WAAY,CACVC,UAAW,gCACb,CACF"}},
+    {"offset": {"line": 0, "column": 471}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 478}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 622}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 629}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 657}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

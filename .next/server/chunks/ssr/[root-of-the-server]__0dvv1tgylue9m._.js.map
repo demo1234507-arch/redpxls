@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/about/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { AboutPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"About Redpxls | Our Story & Vetted Global Creative Network\",\n  description:\n    \"Learn how Redpxls empowers world-class brands with on-demand 24-hour video editing, motion graphics, graphic design, and web development.\",\n  keywords: [\n    \"about redpxls\",\n    \"creative subscription agency team\",\n    \"global video editors\",\n    \"dedicated creative director\",\n  ],\n  alternates: {\n    canonical: \"https://redpxls.com/about\",\n  },\n  openGraph: {\n    title: \"About Redpxls | Our Story & Vetted Global Creative Network\",\n    description:\n      \"Learn how Redpxls empowers world-class brands with on-demand 24-hour video editing, motion graphics, graphic design, and web development.\",\n    url: \"https://redpxls.com/about\",\n  },\n};\n\nexport default function AboutRoute() {\n  return <AboutPageClient />;\n}\n"],"names":["metadata","title","description","keywords","alternates","canonical","openGraph","url","AboutRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAuBe,SAASQ,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,eAAe,CAAA,CAAA,EACzB,eAvBkC,CAChCP,MAAO,6DACPC,YACE,4IACFC,SAAU,CACR,gBACA,oCACA,uBACA,8BACD,CACDC,WAAY,CACVC,UAAW,2BACb,EACAC,UAAW,CACTL,MAAO,6DACPC,YACE,4IACFK,IAAK,2BACP,CACF"}},
+    {"offset": {"line": 0, "column": 801}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 808}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 952}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 959}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 987}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

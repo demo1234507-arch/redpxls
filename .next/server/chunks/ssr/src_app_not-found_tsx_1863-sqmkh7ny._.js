@@ -1,0 +1,3 @@
+module.exports=[3363,a=>{"use strict";var b=a.i(7997),c=a.i(94073);a.s(["default",0,function(){return(0,b.jsx)(c.NotFoundPageClient,{})},"metadata",0,{title:"Page Not Found",description:"The page you are looking for might have been moved, renamed, or is temporarily unavailable.",robots:{index:!1,follow:!0}}])},17537,function(a){a.n(a.i(3363))}];
+
+//# sourceMappingURL=src_app_not-found_tsx_1863-sqmkh7ny._.js.map

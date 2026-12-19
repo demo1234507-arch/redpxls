@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/free-tools/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { FreeToolsPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Free Video ROI & Creative Cost Calculators\",\n  description:\n    \"Interactive video editing ROI calculator, in-house vs agency savings estimator, and creative production timeline planner.\",\n  alternates: {\n    canonical: \"https://redpxls.com/free-tools\",\n  },\n  openGraph: {\n    title: \"Free Video ROI & Creative Cost Calculators | Redpxls\",\n    description:\n      \"Interactive video editing ROI calculator and creative production cost estimator.\",\n    url: \"https://redpxls.com/free-tools\",\n  },\n};\n\nexport default function FreeToolsRoute() {\n  return <FreeToolsPageClient />;\n}\n"],"names":["metadata","title","description","alternates","canonical","openGraph","url","FreeToolsRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAiBe,SAASO,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,mBAAmB,CAAA,CAAA,EAC7B,eAjBkC,CAChCN,MAAO,6CACPC,YACE,4HACFC,WAAY,CACVC,UAAW,gCACb,EACAC,UAAW,CACTJ,MAAO,uDACPC,YACE,mFACFI,IAAK,gCACP,CACF"}},
+    {"offset": {"line": 0, "column": 604}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 611}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 755}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 761}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 789}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

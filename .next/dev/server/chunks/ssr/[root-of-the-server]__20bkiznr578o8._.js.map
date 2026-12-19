@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/madhu/Desktop/redpxl/src/app/faq/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { FaqPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Frequently Asked Questions & SLA Guarantees\",\n  description:\n    \"Answers to common questions about Redpxls 24-hour video editing turnaround, unlimited revisions, IP ownership, and GEO optimization.\",\n  alternates: {\n    canonical: \"https://redpxls.com/faq\",\n  },\n};\n\nexport default function FaqRoute() {\n  return <FaqPageClient />;\n}\n"],"names":["metadata","title","description","alternates","canonical","FaqRoute"],"mappings":";;;;;;;AACA;;;AAEO,MAAMA,WAAqB;IAChCC,OAAO;IACPC,aACE;IACFC,YAAY;QACVC,WAAW;IACb;AACF;AAEe,SAASC;IACtB,qBAAO,8OAAC,mJAAa;;;;;AACvB"}}]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/blog/page.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport { BlogListPageClient } from \"@/components/PageWrappers\";\n\nexport const metadata: Metadata = {\n  title: \"Redpxls Blog & Playbooks | Video Editing, Design & AI Growth Insights\",\n  description:\n    \"Expert playbooks on 24h video editing, short-form hook formulas, SaaS brand systems, and Generative Engine Optimization (GEO).\",\n  keywords: [\n    \"video editing blog\",\n    \"short form video hooks\",\n    \"saas design playbook\",\n    \"geo optimization guide\",\n    \"redpxls insights\",\n  ],\n  alternates: {\n    canonical: \"https://redpxls.com/blog\",\n  },\n  openGraph: {\n    title: \"Redpxls Blog & Playbooks | Video Editing, Design & AI Growth Insights\",\n    description:\n      \"Expert playbooks on 24h video editing, short-form hook formulas, SaaS brand systems, and Generative Engine Optimization (GEO).\",\n    url: \"https://redpxls.com/blog\",\n  },\n};\n\nexport default function BlogIndexRoute() {\n  return <BlogListPageClient />;\n}\n"],"names":["metadata","title","description","keywords","alternates","canonical","openGraph","url","BlogIndexRoute"],"mappings":"gBACA,EAAA,EAAA,CAAA,CAAA,wBAwBe,SAASQ,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,kBAAkB,CAAA,CAAA,EAC5B,eAxBkC,CAChCP,MAAO,wEACPC,YACE,iIACFC,SAAU,CACR,qBACA,yBACA,uBACA,yBACA,mBACD,CACDC,WAAY,CACVC,UAAW,0BACb,EACAC,UAAW,CACTL,MAAO,wEACPC,YACE,iIACFK,IAAK,0BACP,CACF"}},
+    {"offset": {"line": 0, "column": 810}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 817}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 961}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 968}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 996}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
