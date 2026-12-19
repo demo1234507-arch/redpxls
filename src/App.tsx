@@ -1,3 +1,4 @@
+
 import React, { useState, useEffect, lazy, Suspense } from 'react';
 import { AnnouncementBar } from './components/AnnouncementBar';
 import { Navbar } from './components/Navbar';
@@ -6,7 +7,6 @@ import { AnimatedWaveLines } from './components/AnimatedWaveLines';
 import { IntroVideoSection } from './components/IntroVideoSection';
 import { LogoTicker } from './components/LogoTicker';
 import { WorkGallery } from './components/WorkGallery';
-import { ReviewsSection } from './components/ReviewsSection';
 import { FaqSection } from './components/FaqSection';
 import { Footer } from './components/Footer';
 import { QuoteModal } from './components/QuoteModal';
@@ -14,48 +14,102 @@ import { LoginModal } from './components/LoginModal';
 import { RedCursorTrail } from './components/RedCursorTrail';
 import { SeoHeadManager } from './components/SeoHeadManager';
 import { PageSkeletonLoader } from './components/PageSkeletonLoader';
-
-// Dedicated SEO Pages (Lazy Loaded for Bundle Splitting & Performance)
-const ServicePage = lazy(() => import('./pages/ServicePage').then(m => ({ default: m.ServicePage })));
-const ResourcesPage = lazy(() => import('./pages/ResourcesPage').then(m => ({ default: m.ResourcesPage })));
-const IndustryPage = lazy(() => import('./pages/IndustryPage').then(m => ({ default: m.IndustryPage })));
-const ContactPage = lazy(() => import('./pages/ContactPage').then(m => ({ default: m.ContactPage })));
-
-// Dynamic Secondary Pages
-const AboutPage = lazy(() => import('./pages/AboutPage').then(m => ({ default: m.AboutPage })));
-const BlogListPage = lazy(() => import('./pages/BlogListPage').then(m => ({ default: m.BlogListPage })));
-const BlogDetailPage = lazy(() => import('./pages/BlogDetailPage').then(m => ({ default: m.BlogDetailPage })));
-const TermsPage = lazy(() => import('./pages/TermsPage').then(m => ({ default: m.TermsPage })));
-const PrivacyPage = lazy(() => import('./pages/PrivacyPage').then(m => ({ default: m.PrivacyPage })));
-const GlobalRegionsPage = lazy(() => import('./pages/GlobalRegionsPage').then(m => ({ default: m.GlobalRegionsPage })));
-const AgencyWhiteLabelPage = lazy(() => import('./pages/AgencyWhiteLabelPage').then(m => ({ default: m.AgencyWhiteLabelPage })));
-const CompareAlternativesPage = lazy(() => import('./pages/CompareAlternativesPage').then(m => ({ default: m.CompareAlternativesPage })));
-const CaseStudiesPage = lazy(() => import('./pages/CaseStudiesPage').then(m => ({ default: m.CaseStudiesPage })));
-const FreeToolsPage = lazy(() => import('./pages/FreeToolsPage').then(m => ({ default: m.FreeToolsPage })));
-const TrustSecurityPage = lazy(() => import('./pages/TrustSecurityPage').then(m => ({ default: m.TrustSecurityPage })));
-const CareersPartnersPage = lazy(() => import('./pages/CareersPartnersPage').then(m => ({ default: m.CareersPartnersPage })));
-const NotFoundPage = lazy(() => import('./pages/NotFoundPage').then(m => ({ default: m.NotFoundPage })));
-import { ConversionWidgets } from './components/ConversionWidgets';
 import { BlogPost } from './data/blogData';
 
+// Dedicated SEO Pages (Lazy Loaded)
+const ServicePage = lazy(() =>
+  import('./pages/ServicePage').then(m => ({ default: m.ServicePage }))
+);
+const ResourcesPage = lazy(() =>
+  import('./pages/ResourcesPage').then(m => ({ default: m.ResourcesPage }))
+);
+const IndustryPage = lazy(() =>
+  import('./pages/IndustryPage').then(m => ({ default: m.IndustryPage }))
+);
+const ContactPage = lazy(() =>
+  import('./pages/ContactPage').then(m => ({ default: m.ContactPage }))
+);
+
+// Dynamic Secondary Pages
+const AboutPage = lazy(() =>
+  import('./pages/AboutPage').then(m => ({ default: m.AboutPage }))
+);
+const BlogListPage = lazy(() =>
+  import('./pages/BlogListPage').then(m => ({ default: m.BlogListPage }))
+);
+const BlogDetailPage = lazy(() =>
+  import('./pages/BlogDetailPage').then(m => ({ default: m.BlogDetailPage }))
+);
+const TermsPage = lazy(() =>
+  import('./pages/TermsPage').then(m => ({ default: m.TermsPage }))
+);
+const PrivacyPage = lazy(() =>
+  import('./pages/PrivacyPage').then(m => ({ default: m.PrivacyPage }))
+);
+const GlobalRegionsPage = lazy(() =>
+  import('./pages/GlobalRegionsPage').then(m => ({ default: m.GlobalRegionsPage }))
+);
+const AgencyWhiteLabelPage = lazy(() =>
+  import('./pages/AgencyWhiteLabelPage').then(m => ({ default: m.AgencyWhiteLabelPage }))
+);
+const CompareAlternativesPage = lazy(() =>
+  import('./pages/CompareAlternativesPage').then(m => ({ default: m.CompareAlternativesPage }))
+);
+const CaseStudiesPage = lazy(() =>
+  import('./pages/CaseStudiesPage').then(m => ({ default: m.CaseStudiesPage }))
+);
+const FreeToolsPage = lazy(() =>
+  import('./pages/FreeToolsPage').then(m => ({ default: m.FreeToolsPage }))
+);
+const TrustSecurityPage = lazy(() =>
+  import('./pages/TrustSecurityPage').then(m => ({ default: m.TrustSecurityPage }))
+);
+const CareersPartnersPage = lazy(() =>
+  import('./pages/CareersPartnersPage').then(m => ({ default: m.CareersPartnersPage }))
+);
+
 export default function App() {
-  const [currentView, setCurrentView] = useState<string>('home');
+  const [currentView, setCurrentView] = useState<string>(() => {
+    return window.location.pathname === '/contact' ? 'contact' : 'home';
+  });
+
   const [selectedIndustry, setSelectedIndustry] = useState<string>('SaaS & Tech Startups');
   const [selectedServiceSlug, setSelectedServiceSlug] = useState<string>('video-editing');
   const [selectedPost, setSelectedPost] = useState<BlogPost | null>(null);
-  
+
   const [isQuoteOpen, setIsQuoteOpen] = useState(false);
   const [isLoginOpen, setIsLoginOpen] = useState(false);
   const [userEmail, setUserEmail] = useState('');
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
+  // Scroll to top whenever the page changes
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [currentView]);
 
+  // Handle browser back and forward navigation
+  useEffect(() => {
+    const handlePopState = () => {
+      const path = window.location.pathname;
+
+      if (path === '/contact') {
+        setCurrentView('contact');
+      } else {
+        setCurrentView('home');
+      }
+    };
+
+    window.addEventListener('popstate', handlePopState);
+
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+    };
+  }, []);
+
   const showToast = (msg: string) => {
     setToastMessage(msg);
-    setTimeout(() => {
+
+    window.setTimeout(() => {
       setToastMessage(null);
     }, 3500);
   };
@@ -70,11 +124,18 @@ export default function App() {
       setIsLoginOpen(true);
       return;
     }
+
     if (item === 'Pricing Calculator' || item === 'Start Your Project') {
       setIsQuoteOpen(true);
       return;
     }
+
+    // Home navigation
     if (item === 'home' || item === 'Home') {
+      if (window.location.pathname !== '/') {
+        window.history.pushState({}, '', '/');
+      }
+
       setCurrentView('home');
       return;
     }
@@ -98,18 +159,28 @@ export default function App() {
       return;
     }
 
-    if (item === 'Video Editing' || item === 'Video Editing & Motion' || item === 'Video Portfolio') {
+    if (
+      item === 'Video Editing' ||
+      item === 'Video Editing & Motion' ||
+      item === 'Video Portfolio'
+    ) {
       setSelectedServiceSlug('short-form-viral-reels');
       setCurrentView('service-page');
       showToast('Loaded Video Editing Services');
       return;
     }
-    if (item === 'Design' || item === 'Graphic Design & Brand' || item === 'Design Gallery') {
+
+    if (
+      item === 'Design' ||
+      item === 'Graphic Design & Brand' ||
+      item === 'Design Gallery'
+    ) {
       setSelectedServiceSlug('graphic-design');
       setCurrentView('service-page');
       showToast('Loaded Graphic Design & Brand Identity Page');
       return;
     }
+
     if (item === 'Web & Apps' || item === 'Web Case Studies') {
       setSelectedServiceSlug('web-development');
       setCurrentView('service-page');
@@ -118,109 +189,185 @@ export default function App() {
     }
 
     // Contact
-    if (item === 'Contact' || item === 'contact' || item === 'Contact Us' || item === 'Contact Sales & Team' || item === 'Get In Touch' || item === 'Support & Live Chat') {
+    if (
+      item === 'Contact' ||
+      item === 'contact' ||
+      item === 'Contact Us' ||
+      item === 'Contact Sales & Team' ||
+      item === 'Get In Touch' ||
+      item === 'Support & Live Chat'
+    ) {
+      if (window.location.pathname !== '/contact') {
+        window.history.pushState({}, '', '/contact');
+      }
+
       setCurrentView('contact');
       showToast('Loaded Contact & Inquiry Page');
       return;
     }
 
     // About
-    if (item === 'About' || item === 'about' || item === 'About Us' || item === 'Our Story' || item === 'Team' || item === 'Company') {
+    if (
+      item === 'About' ||
+      item === 'about' ||
+      item === 'About Us' ||
+      item === 'Our Story' ||
+      item === 'Team' ||
+      item === 'Company'
+    ) {
       setCurrentView('about');
       showToast('Loaded About Redpxls Page');
       return;
     }
 
     // Blog
-    if (item === 'Blog' || item === 'blog' || item === 'Blog & Playbooks' || item === 'Blog & Creator Playbooks' || item === 'Creator Guides') {
+    if (
+      item === 'Blog' ||
+      item === 'blog' ||
+      item === 'Blog & Playbooks' ||
+      item === 'Blog & Creator Playbooks' ||
+      item === 'Creator Guides'
+    ) {
       setCurrentView('blog');
       showToast('Loaded Blog & Creator Playbooks');
       return;
     }
 
     // Terms
-    if (item === 'Terms' || item === 'terms' || item === 'Terms of Service') {
+    if (
+      item === 'Terms' ||
+      item === 'terms' ||
+      item === 'Terms of Service'
+    ) {
       setCurrentView('terms');
       showToast('Loaded Terms of Service Page');
       return;
     }
 
     // Privacy
-    if (item === 'Privacy' || item === 'privacy' || item === 'Privacy Policy') {
+    if (
+      item === 'Privacy' ||
+      item === 'privacy' ||
+      item === 'Privacy Policy'
+    ) {
       setCurrentView('privacy');
       showToast('Loaded Privacy Policy Page');
       return;
     }
 
     // Global Regions
-    if (item === 'Global Regions' || item === 'global-regions' || item === 'US, UK, Canada & EU Coverage') {
+    if (
+      item === 'Global Regions' ||
+      item === 'global-regions' ||
+      item === 'US, UK, Canada & EU Coverage'
+    ) {
       setCurrentView('global-regions');
       showToast('Loaded Global Regions (US, UK, CA, EU) Hub');
       return;
     }
 
     // White-Label Partner
-    if (item === 'White-Label Partner' || item === 'white-label' || item === 'White-Label Agency Program') {
+    if (
+      item === 'White-Label Partner' ||
+      item === 'white-label' ||
+      item === 'White-Label Agency Program'
+    ) {
       setCurrentView('white-label');
       showToast('Loaded White-Label Agency Partner Program');
       return;
     }
 
     // Compare Alternatives
-    if (item === 'Compare Alternatives' || item === 'compare' || item === 'Why Redpxls vs In-House Hiring') {
+    if (
+      item === 'Compare Alternatives' ||
+      item === 'compare' ||
+      item === 'Why Redpxls vs In-House Hiring'
+    ) {
       setCurrentView('compare-alternatives');
       showToast('Loaded Comparison & ROI Engine Page');
       return;
     }
 
     // Case Studies
-    if (item === 'Case Studies' || item === 'case-studies' || item === 'Verified Client ROI & Case Studies' || item === 'Client Results') {
+    if (
+      item === 'Case Studies' ||
+      item === 'case-studies' ||
+      item === 'Verified Client ROI & Case Studies' ||
+      item === 'Client Results'
+    ) {
       setCurrentView('case-studies');
       showToast('Loaded Verified Client Case Studies');
       return;
     }
 
     // Free Tools & Calculators
-    if (item === 'Free Tools' || item === 'free-tools' || item === 'Video ROI & Cost Calculators' || item === 'Calculators' || item === 'Free Calculators') {
+    if (
+      item === 'Free Tools' ||
+      item === 'free-tools' ||
+      item === 'Video ROI & Cost Calculators' ||
+      item === 'Calculators' ||
+      item === 'Free Calculators'
+    ) {
       setCurrentView('free-tools');
       showToast('Loaded Free Video Calculators & Tools');
       return;
     }
 
     // Trust, Security & Compliance
-    if (item === 'Trust & Security' || item === 'trust-security' || item === 'Security & Compliance' || item === 'Refund Policy' || item === 'WCAG Accessibility') {
+    if (
+      item === 'Trust & Security' ||
+      item === 'trust-security' ||
+      item === 'Security & Compliance' ||
+      item === 'Refund Policy' ||
+      item === 'WCAG Accessibility'
+    ) {
       setCurrentView('trust-security');
       showToast('Loaded Security, Compliance & Leadership Page');
       return;
     }
 
     // Careers & Open Roles
-    if (item === 'Careers' || item === 'careers' || item === 'Open Roles & Hiring') {
+    if (
+      item === 'Careers' ||
+      item === 'careers' ||
+      item === 'Open Roles & Hiring'
+    ) {
       setCurrentView('careers');
       showToast('Loaded Careers & Global Hiring Page');
       return;
     }
 
     // Partners & Affiliate
-    if (item === 'Partners' || item === 'partners' || item === 'Affiliate & Partner Network') {
+    if (
+      item === 'Partners' ||
+      item === 'partners' ||
+      item === 'Affiliate & Partner Network'
+    ) {
       setCurrentView('partners');
       showToast('Loaded Partner & Affiliate Program');
       return;
     }
 
     // Resources & FAQ
-    if (item === 'Resources' || item === 'Creator & Brand Guides') {
+    if (
+      item === 'Resources' ||
+      item === 'Creator & Brand Guides'
+    ) {
       setCurrentView('resources');
       showToast('Loaded Inbound Lead Resources & Playbooks');
       return;
     }
-    if (item === 'FAQ' || item === 'Frequently Asked Questions') {
+
+    if (
+      item === 'FAQ' ||
+      item === 'Frequently Asked Questions'
+    ) {
       setCurrentView('faq');
       showToast('Navigated to FAQ Section');
       return;
     }
 
-    // Industries (All 9)
+    // Industries
     if (
       item === 'SaaS & Tech Startups' ||
       item === 'E-Commerce & DTC Brands' ||
@@ -240,15 +387,19 @@ export default function App() {
       return;
     }
 
-    // Fallback for general navigation buttons
+    // Fallback navigation
     if (item === 'Services') {
       setSelectedServiceSlug('video-editing');
       setCurrentView('service-page');
     } else if (item === 'Work') {
       setCurrentView('home');
-      setTimeout(() => {
+
+      window.setTimeout(() => {
         const el = document.getElementById('work-gallery');
-        if (el) el.scrollIntoView({ behavior: 'smooth' });
+
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth' });
+        }
       }, 100);
     } else if (item === 'Industries') {
       setSelectedIndustry('SaaS & Tech Startups');
@@ -271,7 +422,7 @@ export default function App() {
       {/* Red Cursor Trail Effect */}
       <RedCursorTrail />
 
-      {/* Full-Bleed Top Background (Behind AnnouncementBar, Navbar & Hero) */}
+      {/* Full-Bleed Top Background */}
       {currentView === 'home' && (
         <div className="absolute top-0 left-0 right-0 w-full h-[950px] pointer-events-none overflow-hidden z-0">
           <AnimatedWaveLines />
@@ -285,12 +436,12 @@ export default function App() {
         </div>
       )}
 
-      {/* Top Announcement Bar */}
+      {/* Announcement Bar */}
       <div className="relative z-20">
         <AnnouncementBar onStartClick={() => setIsQuoteOpen(true)} />
       </div>
 
-      {/* Floating Navbar */}
+      {/* Navbar */}
       <div className="relative z-30">
         <Navbar
           onStartProject={() => setIsQuoteOpen(true)}
@@ -301,35 +452,38 @@ export default function App() {
 
       {/* Main Dynamic View Content */}
       <main className="flex-1 relative z-10">
-        <Suspense fallback={
-          <PageSkeletonLoader type={
-            currentView === 'service-page' ? 'service' :
-            currentView.startsWith('blog') ? 'blog' :
-            currentView === 'industry-page' ? 'industry' : 'general'
-          } />
-        }>
+        <Suspense
+          fallback={
+            <PageSkeletonLoader
+              type={
+                currentView === 'service-page'
+                  ? 'service'
+                  : currentView.startsWith('blog')
+                  ? 'blog'
+                  : currentView === 'industry-page'
+                  ? 'industry'
+                  : 'general'
+              }
+            />
+          }
+        >
           {currentView === 'home' && (
             <>
               <Hero onStartNow={handleStartNow} />
-
-              {/* Trusted By Moving Logos Banner */}
               <LogoTicker />
+              <IntroVideoSection
+                onStartProject={() => setIsQuoteOpen(true)}
+              />
 
-              {/* Featured Intro Video Player Section */}
-              <IntroVideoSection onStartProject={() => setIsQuoteOpen(true)} />
-
-
-
-              {/* Work & Portfolio Gallery */}
               <div id="work-gallery">
-                <WorkGallery onStartProject={() => setIsQuoteOpen(true)} />
+                <WorkGallery
+                  onStartProject={() => setIsQuoteOpen(true)}
+                />
               </div>
 
-              {/* Reviews & Social Proof */}
-              {/* <ReviewsSection /> */}
-
-              {/* High-converting FAQ Section */}
-              <FaqSection onStartProject={() => setIsQuoteOpen(true)} />
+              <FaqSection
+                onStartProject={() => setIsQuoteOpen(true)}
+              />
             </>
           )}
 
@@ -356,12 +510,8 @@ export default function App() {
             />
           )}
 
-          {currentView === 'contact' && (
-            <ContactPage
-              onStartProject={() => setIsQuoteOpen(true)}
-              onNavSelect={handleNavSelect}
-            />
-          )}
+          {/* Contact Page */}
+          {currentView === 'contact' && <ContactPage />}
 
           {currentView === 'about' && (
             <AboutPage
@@ -458,14 +608,13 @@ export default function App() {
 
           {currentView === 'faq' && (
             <div className="py-8">
-              <FaqSection onStartProject={() => setIsQuoteOpen(true)} />
+              <FaqSection
+                onStartProject={() => setIsQuoteOpen(true)}
+              />
             </div>
           )}
         </Suspense>
       </main>
-
-      {/* Conversion & Exit Intent Widgets */}
-      {/* <ConversionWidgets onStartProject={() => setIsQuoteOpen(true)} /> */}
 
       {/* Footer */}
       <Footer
@@ -473,7 +622,7 @@ export default function App() {
         onNavSelect={handleNavSelect}
       />
 
-      {/* Interactive Quote Modal Engine */}
+      {/* Quote Modal */}
       <QuoteModal
         isOpen={isQuoteOpen}
         initialEmail={userEmail}
@@ -488,4 +637,3 @@ export default function App() {
     </div>
   );
 }
-
